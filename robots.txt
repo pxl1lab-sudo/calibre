@@ -1,0 +1,3 @@
+# Founders MVP — not for indexing until the brand name is cleared.
+User-agent: *
+Disallow: /
